@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0052cc"/>
+      <stop offset="52%" stop-color="#072c7a"/>
+      <stop offset="100%" stop-color="#051336"/>
+    </linearGradient>
+
+    <linearGradient id="arcGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4ade80"/>
+      <stop offset="55%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+
+    <linearGradient id="whiteA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+
+    <linearGradient id="greenJ" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a3e635"/>
+      <stop offset="55%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+
+    <linearGradient id="swooshGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#15803d"/>
+      <stop offset="55%" stop-color="#4ade80"/>
+      <stop offset="100%" stop-color="#a3e635"/>
+    </linearGradient>
+
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="60%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#84cc16"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="116" fill="url(#bgGrad)"/>
+
+  <!-- Framing Circular Arc -->
+  <path d="M 118,248 A 148,148 0 0,1 356,96" fill="none" stroke="url(#arcGrad)" stroke-width="11" stroke-linecap="round"/>
+  <path d="M 402,172 A 148,148 0 0,1 384,268" fill="none" stroke="#06b6d4" stroke-width="9" stroke-linecap="round"/>
+
+  <!-- White Letter A -->
+  <path d="M 206,96 L 266,96 L 320,256 L 272,256 L 256,214 L 188,214 L 166,256 L 122,256 Z M 202,178 L 244,178 L 226,130 Z" fill="url(#whiteA)" stroke="#e2e8f0" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Green Letter J -->
+  <path d="M 314,96 L 364,96 L 364,218 C 364,258 336,278 296,278 L 296,238 C 312,238 314,228 314,212 Z" fill="url(#greenJ)" stroke="#ecfdf5" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Sweeping Upward Swoosh Arrow Through AJ -->
+  <path d="M 118,248 Q 222,162 358,128 L 350,104 L 424,84 L 414,158 L 388,140 Q 254,176 146,256 Z" fill="url(#swooshGrad)" stroke="#ecfdf5" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- MoneyPro Wordmark -->
+  <text x="256" y="344" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="76" font-style="italic" font-weight="800" letter-spacing="-2">
+    <tspan fill="#ffffff">Money</tspan><tspan fill="#4ade80">Pro</tspan>
+  </text>
+
+  <!-- Mini Chart Bars & Wave Accent -->
+  <rect x="400" y="394" width="16" height="44" rx="3" fill="#38bdf8" opacity="0.85"/>
+  <rect x="424" y="376" width="16" height="62" rx="3" fill="#22d3ee" opacity="0.9"/>
+  <rect x="448" y="356" width="16" height="82" rx="3" fill="#67e8f9"/>
+  <path d="M 0,468 Q 210,418 512,418 L 512,512 L 0,512 Z" fill="url(#waveGrad)"/>
+</svg>
